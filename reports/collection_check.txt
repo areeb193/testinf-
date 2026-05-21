@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /opt/pyvenv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.5', 'Platform': 'Linux-4.4.0-x86_64-with-glibc2.41', 'Packages': {'pytest': '9.0.2', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'cov': '7.0.0', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.3.0', 'Faker': '40.1.2', 'ddtrace': '4.4.0'}, 'PLATFORM': 'linux/amd64', 'CI': 'true'}
+rootdir: /mnt/data/selenium_bookme_clean_project
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.13.0, cov-7.0.0, metadata-3.1.1, json-report-1.5.0, asyncio-1.3.0, Faker-40.1.2, ddtrace-4.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 10 items
+
+<Dir selenium_bookme_clean_project>
+  <Package tests>
+    <Module test_01_homepage.py>
+      <Function test_01_homepage_loads_successfully>
+      <Function test_02_main_ticketing_services_are_visible>
+      <Function test_03_faq_and_footer_support_are_visible>
+    <Module test_02_login.py>
+      <Function test_04_login_modal_or_login_page_opens>
+      <Function test_05_empty_login_validation_or_prompt_is_displayed>
+    <Module test_03_flights.py>
+      <Function test_06_flights_tab_shows_search_components>
+      <Function test_07_empty_flight_search_keeps_validation_or_search_context>
+      <Function test_08_flight_route_search_checks_availability_or_ticket_price>
+    <Module test_04_buses.py>
+      <Function test_09_bus_tab_shows_booking_search_components>
+      <Function test_10_bus_route_search_checks_ticket_price_or_schedule>
+
+========================= 10 tests collected in 0.40s ==========================
+EXIT=0

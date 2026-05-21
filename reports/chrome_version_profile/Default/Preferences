@@ -1,0 +1,68 @@
+{
+   "protection": {
+      "macs": {
+         "account_values": {
+            "browser": {
+               "show_home_button": "2D7F173107AB44FF027AC0C5C29540DAF0F3C5737CA1CCCFC1FAE3AA09A9F315"
+            },
+            "extensions": {
+               "ui": {
+                  "developer_mode": "0DBA4BD416F2A15A99E8E9A5652BBCDC02588DF62163A1B7696141DCA124A028"
+               }
+            },
+            "homepage": "55BE90616F14131810A1CC5E639022C3793728F7D08CBA94295141FF494BB77B",
+            "homepage_is_newtabpage": "84BC09F8AC1DA257127D2A3AD35040EB4FAA76E6AECA7DCB1FEBB05258C4591F",
+            "session": {
+               "restore_on_startup": "4B195827842513132E3ACA51B77F22AC24B0BA9C4546AC36538AB5A1EF2763BE",
+               "startup_urls": "AE5113F827AA1CEE17F27E045122703287EB988E0C8D59EED2DE50753BA07E6D"
+            }
+         },
+         "browser": {
+            "show_home_button": "63B42FB65EB61419C65CC799091D9D373E8D369FBFB658697D2DDC8D7108F91F"
+         },
+         "default_search_provider_data": {
+            "template_url_data": "F3ABF0917148C4F97F85D45B9773B192C0B2CBD9CE3A0A14A3273015D1A40439"
+         },
+         "enterprise_signin": {
+            "policy_recovery_token": "2574D1E63645D5550A0D9A3F6AA0E0DBD616C022A16368733DDCB25234881649"
+         },
+         "extensions": {
+            "install": {
+               "initiallist": "06242653E662DB4E1FAF2761BB9A8CD2BB8A7D8351EFA52FE2D9FE51694B46E5",
+               "initialprovidername": "2E25D4307D40186F0DF764D2D932ED593A4E5B7F6D5FB510F779A22B1E238085"
+            },
+            "ui": {
+               "developer_mode": "F22B8E550087C51F6D58A3217A4C0FC4DFDAE2DBE064463E20BC657D6264675E"
+            }
+         },
+         "google": {
+            "services": {
+               "account_id": "2A0E9A3975C434C2D138F7A408D5D596C799C5377BA9F97F1F343EC24CB07BA5",
+               "last_signed_in_username": "4E50F9C6CE588A8557B9BDDD2FFF50CDACC9753DD6FFF836DA61C7336BEDAEE1",
+               "last_username": "4560CD1F97FC75DA1247A100B86E2C451978184868CE7E84E87D38443E3AAC55"
+            }
+         },
+         "homepage": "0C7E09D252D74B14BF01949F34115FBBF351569F8A8672A25EE0B0AE2D0B8A92",
+         "homepage_is_newtabpage": "5399E3D846B49719854E59F9C4F043E04A5E46C6CB0DD12820A11A8B55760527",
+         "media": {
+            "cdm": {
+               "origin_data": "BF29F530F6B04220B33A6FC3505327B5753E6794AED6A501452EC6B4E41E39EC"
+            },
+            "storage_id_salt": "6C6562AD056E0319025129449EAA4F111227EFC4BDF0FD6853BCCA96258299BC"
+         },
+         "pinned_tabs": "1E90A3A0C0DC62D9A8947F1EAC3D107120A18BCAF45F8F32628EFA9FAD0D62FF",
+         "prefs": {
+            "preference_reset_time": "311E7C028879ED785AECA3D70CFB95DECEBD0DD9FA8AB10021D9DC6EE17CB0E9"
+         },
+         "safebrowsing": {
+            "incidents_sent": "AAC29D89062C3033D6B9AE60069109A293E54685D33B5635C69DD7CDC97A9413"
+         },
+         "schedule_to_flush_to_disk": "B58F93EE8183A5FB44CF846A0A8B77EF731D91E6EAC4175365B6E8FB0B4F8B40",
+         "search_provider_overrides": "9F01E47BD54B05FB7B245FF125A946E481305C09BE07B8FA9BA9EC72C66163ED",
+         "session": {
+            "restore_on_startup": "F03053D627098965DD5CCBAE5323A1ECF9D80665A599E6A5F9F0142A507BB664",
+            "startup_urls": "6C492FDAB184C8AF23C181F068343ECD141485CD29638E7482D43DFBBCAD8EC3"
+         }
+      }
+   }
+}
